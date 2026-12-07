@@ -48,6 +48,6 @@ dockerRepository := Option("eu.gcr.io/contribly-dev")
 dockerCommands ++= Seq(
     Cmd("USER", "root"),
     Cmd("RUN", "pacman", "-Syu", "--noconfirm"),
-    Cmd("RUN", "pacman", "-S", "--noconfirm", "jre25-openjdk-headless=25.0.5.1.u2-1", "imagemagick", "ffmpeg", "mediainfo", "perl-image-exiftool", "extra/libwebp", "libvips=8.18.5-1"),
+    Cmd("RUN", "pacman", "-S", "--noconfirm", "jre25-openjdk-headless=25.0.5.1.u2-1", "imagemagick", "ffmpeg", "mediainfo", "perl-image-exiftool", "extra/libwebp", "libvips=8.19.0-1"),
     Cmd("RUN", "ln", "-s", "/usr/bin/vendor_perl/exiftool", "/usr/bin/exiftool")
 )
