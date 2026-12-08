@@ -43,7 +43,7 @@ PlayKeys.devSettings := Seq("play.server.http.port" -> "9010")
 
 enablePlugins(DockerPlugin)
 import com.typesafe.sbt.packager.docker._
-dockerBaseImage := "archlinux/archlinux:latest"
+dockerBaseImage := "archlinux/archlinux@sha256:673b45ad77bdadd4e6a628fcfb023f079a4c54ea03b9fbcad59f461f7a3771a2"
 dockerRepository := Option("eu.gcr.io/contribly-dev")
 dockerCommands ++= Seq(
     Cmd("USER", "root"),
